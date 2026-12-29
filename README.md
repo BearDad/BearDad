@@ -10,7 +10,7 @@ Embedded and machine-vision developer from Spain. C++ on microcontrollers by day
 - ⚡ **Background:** industrial automation and robotics: wiring, control panels, PCB design
 - 🌱 **Learning:** modern C++, Go, computer vision
 - 🎯 **Heading to:** low-level systems, FPGA and HPC
-- 🐧 **Setup:** Arch + Hyprland + Neovim + fish ([dotfiles](https://github.com/BearDad/.dotfiles))
+- 🐧 **Setup:** Arch + Hyprland + Neovim + fish ([dotfiles](https://github.com/BearDad/dotfiles))
 - 👯 Happy to collaborate on open source
 
 ## 🧰 Toolbox
