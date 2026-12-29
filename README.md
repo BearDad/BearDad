@@ -43,7 +43,7 @@ Embedded and machine-vision developer from Spain. C++ on microcontrollers by day
 ## 📈 Activity
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=BearDad&theme=algolia&show_icons=true&hide_border=false&count_private=false" alt="BearDad's GitHub stats" />
+  <img height="160" src="https://raw.githubusercontent.com/BearDad/BearDad/output/stats.svg" alt="BearDad's GitHub stats" />
   <img height="160" src="https://streak-stats.demolab.com/?user=BearDad&theme=algolia&hide_border=false" alt="GitHub contribution streak" />
 </p>
 

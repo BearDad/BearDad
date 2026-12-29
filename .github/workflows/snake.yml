@@ -1,4 +1,4 @@
-name: Generate snake animation
+name: Generate snake animation and stats card
 
 on:
   schedule:
@@ -15,6 +15,17 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      # Before the snake: that step runs as root and would own dist/.
+      # If this fails, the job stops and the last good card stays online
+      - name: Generate stats.svg
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=algolia&show_icons=true&hide_rank=true
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - name: Generate snake.svg
         uses: Platane/snk@v3
         id: snake-gif
